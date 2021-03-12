@@ -8,4 +8,3 @@ Additional detail on code and rationale
 
 * Occupancy estimate: Assuming only 50% of guests leave a review, doubling the number of reviews in last 12 months = number of stays. number of stays * Days Occupied Estimate / 365 = occupancy rate. Note this was capped at 70% in line with industry standards.
 
-*   
